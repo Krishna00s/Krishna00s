@@ -2,7 +2,7 @@
 - 👀 I’m interested in Programming. 
 - 🌱 I’m currently learning Web Development.
 - 💞️ I’m looking to collaborate on projects related to front end  web development.
-- 📫 My contacts: thisiskrishnaa2@gmail.com my email, https://www.instagram.com/cyprus_00s/ is my instagram handling account.
+- 📫 My contacts: thisiskrishnaa2@gmail.com my email, https://www.instagram.com/krishnaxguptaa/ is my instagram handling account.
 - 😄 Pronouns: he/him
 - ⚡ Fun fact: idk
 
