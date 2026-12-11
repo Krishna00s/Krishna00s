@@ -85,7 +85,7 @@ Canvas API · GSAP · Responsive Design · Scroll-driven Experiences
 
 **Currently exploring**
 
-Three.js · WebGL · Performance Engineering · Backend Development · Full-stack Architecture
+Three.js · Lenis · WebGL · Performance Engineering · Backend Development · Full-stack Architecture
 
 ---
 
@@ -115,17 +115,19 @@ It's all part of the process.
 
 ---
 
-## 05 — The work in numbers
+## 05 — Behind the commits
 
 <div align="center">
 
-<img width="48%" src="https://github-readme-stats.vercel.app/api?username=Krishna00s&show_icons=true&hide_border=true&bg_color=0d1117&title_color=ffffff&text_color=aaaaaa&icon_color=aaaaaa" alt="GitHub statistics" />
-
-<img width="48%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Krishna00s&layout=compact&hide_border=true&bg_color=0d1117&title_color=ffffff&text_color=aaaaaa" alt="Most used languages" />
+<img width="90%" src="https://ghchart.rshah.org/808080/Krishna00s" alt="GitHub contribution calendar" />
 
 <br>
 
-<img width="90%" src="https://github-readme-activity-graph.vercel.app/graph?username=Krishna00s&bg_color=0d1117&color=aaaaaa&line=ffffff&point=aaaaaa&area=true&hide_border=true" alt="Contribution activity" />
+<img src="https://streak-stats.demolab.com?user=Krishna00s&theme=github-dark-blue&hide_border=true&background=0D1117&ring=999999&fire=FFFFFF&currStreakLabel=FFFFFF" alt="GitHub contribution streak" />
+
+<br>
+
+[Explore my GitHub activity](https://github.com/Krishna00s)
 
 </div>
 
